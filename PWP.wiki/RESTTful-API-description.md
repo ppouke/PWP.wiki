@@ -247,8 +247,8 @@ to allow the fetching of a gallery of played games from a database to a client.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Writing this|Elmeri|3 hours| 
+|Writing this|Sakaria|3 hours| 
+|Planning the API|Everyone|3 hours| 
 |||| 
 |||| 
