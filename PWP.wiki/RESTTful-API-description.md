@@ -148,7 +148,7 @@ Within a game, users have access to all the information you would in a face-to-f
 In addition, users can of course see whose turn it is.
 During their turn, users can modify the game state by placing a block.
 
-
+![](https://github.com/ppouke/PWP/blob/master/documentation/httpblokus.png)
 
 ## API uses
 ---
