@@ -91,7 +91,11 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: The API will provide access to view and play games of Blokus using HTTP requests. Users can request available games and join them. The state of the game can be requested and turns can be taken.
+
+This project is implemented with an API due to the increased flexibility it gives in creating game environments for the blokus game.
+With this, clients can be created individually and originally without the worry of their incompatibility with each other. 
+Thus we enable a way to remotely play the game of blokus, regardless of distance or hardware.
 
 ## Main concepts and relations
 ---
@@ -139,7 +143,10 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: The API allows requesting all available games. Based on the given list, users can join or create a game.
+Within a game, users have access to all the information you would in a face-to-face game session. This includes the state of the board, and for each player, blocks that are available.
+In addition, users can of course see whose turn it is.
+During their turn, users can modify the game state by placing a block.
 
 
 
@@ -180,9 +187,11 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: A typical client to use this API would be one that allows its user to play the game intuitively. This would require at least requesting the state of a specified game, visualizing it, then offering a way to place any available blocks in any desired and legal way.
+Most likely clients would also want to offer an interface to view, join and create games as well.
+Overall, a typical client would likely want to implement all of the functionality offered by the API.
 
-
+Alternatively, a client could be made just to monitor the available games, or perhaps to automatically create a game at a certain time.
 
 ## Related work
 ---
@@ -223,7 +232,15 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: An API similar to ours in function is the [API for Online Go](https://ogs.docs.apiary.io/#). 
+The API looks to be using REST API based on the architecture of the URLs showing statlessness. 
+The API offers multifaceted functionality. Firstly, it allows the listing and filtering of games, getting a game, and the ability to commit actions in the game such as pause, move or resign.  
+It also gives additonal meta functionality such as to give/post meta information of players' details, player groups and player torunaments.
+An example of the usage of this API can be found at onlinge-go.com, which uses this api in a browser based application form playing GO. 
+It fully implements the functionality offered, allowing for groups, tournaments and puzzles, all communicated with thorugh the API.
+
+Something simpler but with similar intent is the [Chess Gallery Game Refrencec API](https://chess.gallery/api/gameref), which intends
+to allow the fetching of a gallery of played games from a database to a client. 
 
 
 
