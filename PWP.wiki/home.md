@@ -3,7 +3,6 @@
 |**Group Number**|     |                        
 |HTTPBlokus|    |                       
 |Elmeri Uotila|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
+|Sakaria Pouke|         |                
+|Juho Kalliokoski|      |                                                
 |Evaluation mode |      |                   
