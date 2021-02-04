@@ -239,7 +239,7 @@ It also gives additonal meta functionality such as to give/post meta information
 An example of the usage of this API can be found at onlinge-go.com, which uses this api in a browser based application form playing GO. 
 It fully implements the functionality offered, allowing for groups, tournaments and puzzles, all communicated with thorugh the API.
 
-Something simpler but with similar intent is the [Chess Gallery Game Refrencec API](https://chess.gallery/api/gameref), which intends
+Something simpler but with similar intent is the [Chess Gallery Game Reference API](https://chess.gallery/api/gameref), which intends
 to allow the fetching of a gallery of played games from a database to a client. 
 
 
