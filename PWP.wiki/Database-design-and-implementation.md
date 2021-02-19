@@ -107,14 +107,13 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
-:pencil2: *The table can have the following structure*
-
+Game:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Id|Integer|not nullable|Auto incrementing|Unique|Primary key| 
+|Players|||All the players that are part of this specific game|Relationship|| 
+|Board_State|Integer|not nullable|Id of the board state for this game||Foreign key pointing to board_state| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
