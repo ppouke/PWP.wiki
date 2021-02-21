@@ -111,8 +111,10 @@ game:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Id|Integer|not nullable|Auto incrementing|Unique|Primary key| 
-|Players|Relationship to player-table||All the players that are part of this specific game|Back populates game-column|| 
-|Board_State|Integer|not nullable|Id of the board state for this game||Foreign key pointing to board_state-table| 
+|players|Relationship to player-table||All the players that are part of this specific game|Back populates game-column|| 
+|board_state_id|Integer|not nullable|Id of the board state for this game||Foreign key pointing to board_state-table| 
+|board_state|Relationship||relationship to the board state for this game|back populates "game"|| 
+
 
 board_state:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -120,6 +122,8 @@ board_state:
 |Id|Integer|not nullable|Auto incrementing|Unique|Primary key| 
 |placed_blocks|String|Not nullable|400 characters long. Each character points to a slot on the board, each character is a number that points to a player whose block is in that spot. 0 if the slot is empty||| 
 |turn_information|Integer|Not nullable|Points to the player whose turn it is currently||Foreign key pointing to player-table|
+|game|Relationship||relationship to the game|back populates "board_state"|| 
+
 
  player:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -127,8 +131,10 @@ board_state:
 |Id|Integer|not nullable|Auto incrementing|Unique|Primary key| 
 |color|String||Hex values of the color of the blocks|Unique||
 |available_blocks|String||String of 0s and 1s. Each 0 or 1 represents if player has that block available or not|||
+|game_id|Integer||||Foreign key to the game this player is part of| 
 |game|Relationship to the game-table||The game that this player is part of|||  
-:pencil2: *Do not forget to include a diagram presenting the relations*
+
+[[https://github.com/ppouke/PWP/blob/master/documentation/database_graph.jpg|alt=database_graph]]
 
 ## Database implementation
 ---
