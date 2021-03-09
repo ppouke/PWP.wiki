@@ -119,7 +119,9 @@ You can get a maximum of 2.5 points after completing this section.
 |:-------------------: |:------------:|:--------------------:|
 |GameCollection        |/api/games                       |List of games on the server                      |
 |Game                  |/api/games/\<gameid\>            |Information about specified game                 |
-
+|Players               |/api/games/\<gameid\>/players    |List of players and their available blocks       |
+|GameState             |/api/games/\<gameid\>/state      |Board state and turn information                 |
+|Blocks                |/api/blocks                      |List of valid blocks to use in-game              |
 
 :pencil2: *Draw here your state machine diagram*
 
