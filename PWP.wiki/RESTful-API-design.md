@@ -118,7 +118,7 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |GameCollection        |/api/games                       |List of games on the server                      |
-|Game                  |/api/games/<gameid>              |Information about specified game                 |
+|Game                  |/api/games/\<gameid\>            |Information about specified game                 |
 
 
 :pencil2: *Draw here your state machine diagram*
