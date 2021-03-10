@@ -122,6 +122,7 @@ You can get a maximum of 2.5 points after completing this section.
 |GameState             |/api/games/\<gameid\>/state/     |Board state and turn information                 |
 |Player                |/api/players/\<playerid\>        |Player color and available blocks                |
 |Blocks                |/api/blocks/                     |List of valid blocks to use in-game              |
+
 :pencil2: *Draw here your state machine diagram*
 ![State diagram](https://github.com/ppouke/PWP/blob/master/documentation/API-design.png)
 
