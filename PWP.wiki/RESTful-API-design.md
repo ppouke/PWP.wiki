@@ -245,6 +245,7 @@ You can get a maximum of 13.75 points in this section:
 
 
 https://github.com/ppouke/PWP/blob/master/documentation/API%20documentation.md
+
 https://blokus.docs.apiary.io/#
 
 
