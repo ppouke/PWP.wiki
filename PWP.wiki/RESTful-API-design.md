@@ -262,7 +262,7 @@ Explain briefly how your API meets REST principles. Focus specially in the four 
 </bloquote>
 
 </details>
-Our API meets REST principles. Specifically the <strong>addressability</strong> can be seen as every resource is available using URI and same URIs point into the same resources all the time. Our API has **uniform interface** as the HTTP methods we use behave in the standardized ways (eg. GET for receiving the resource, POST for adding new resources and PUT for updating existing resources). **Connectedness** is achieved as you can get to any resource using links no matter in which resource you start from. Our API is also **stateless** as all resources are created and edited by the client and server only stores and updates them in the database. 
+Our API meets REST principles. Specifically the <strong>addressability</strong> can be seen as every resource is available using URI and same URIs point into the same resources all the time. Our API has <strong>uniform interface</strong> as the HTTP methods we use behave in the standardized ways (eg. GET for receiving the resource, POST for adding new resources and PUT for updating existing resources). <strong>Connectedness</strong> is achieved as you can get to any resource using links no matter in which resource you start from. Our API is also <strong>stateless</strong> as all resources are created and edited by the client and server only stores and updates them in the database. 
 ---
 
 ---
