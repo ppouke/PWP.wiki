@@ -244,7 +244,7 @@ You can get a maximum of 13.75 points in this section:
 
 
 
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+https://github.com/ppouke/PWP/blob/master/documentation/API%20documentation.md
 
 
 
