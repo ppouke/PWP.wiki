@@ -303,7 +303,6 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Planning and writing API documentation|Elmeri|8h| 
+|Planning and writing API documentation|Sakaria|8h| 
+|Planning and writing API documentation|Juho|8h|
