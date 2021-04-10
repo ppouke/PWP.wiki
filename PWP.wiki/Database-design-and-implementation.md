@@ -112,7 +112,6 @@ game:
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Id|Integer|not nullable|Auto incrementing|Unique|Primary key| 
 |players|Relationship to player-table||All the players that are part of this specific game|Back populates game-column|| 
-|board_state_id|Integer|not nullable|Id of the board state for this game||Foreign key pointing to board_state-table| 
 |board_state|String||Current placed blocks||| 
 |turn_information|Integer||Id of current player||| 
 
