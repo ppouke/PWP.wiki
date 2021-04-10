@@ -116,14 +116,6 @@ game:
 |board_state|Relationship||relationship to the board state for this game|back populates "game"|| 
 
 
-board_state:
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Id|Integer|not nullable|Auto incrementing|Unique|Primary key| 
-|placed_blocks|String|Not nullable|400 characters long. Each character points to a slot on the board, each character is a number that points to a player whose block is in that spot. 0 if the slot is empty||| 
-|turn_information|Integer|Not nullable|Points to the player whose turn it is currently||Foreign key pointing to player-table|
-|game|Relationship||relationship to the game|back populates "board_state"|| 
-
 
  player:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -146,7 +138,7 @@ board_state:
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Id|Integer|not nullable|Auto incrementing|Unique|Primary key| 
 |player|Relationship to player||link to current player||links to player|
-|board_state|Relationship to the board-state||link to current board_state||links to board_state|
+|game|Relationship to the game||link to current board_state||links to board_state|
 |used_blocks|String||For editing the players used blocks|||
 |board_state|String||For editing next player in turn|||
 
