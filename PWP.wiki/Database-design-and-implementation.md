@@ -130,9 +130,26 @@ board_state:
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Id|Integer|not nullable|Auto incrementing|Unique|Primary key| 
 |color|String||Hex values of the color of the blocks|Unique||
-|available_blocks|String||String of 0s and 1s. Each 0 or 1 represents if player has that block available or not|||
+|used_blocks|String||String of block ids. Each id represents if player has used that block or not|||
 |game_id|Integer||||Foreign key to the game this player is part of| 
 |game|Relationship to the game-table||The game that this player is part of|||  
+
+
+ block:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Id|Integer|not nullable|Auto incrementing|Unique|Primary key| 
+|shape|String||The shape of the block encoded as a string|||
+
+ transaction:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Id|Integer|not nullable|Auto incrementing|Unique|Primary key| 
+|player|Relationship to player||link to current player||links to player|
+|board_state|Relationship to the board-state||link to current board_state||links to board_state|
+|used_blocks|String||For editing the players used blocks|||
+|board_state|String||For editing next player in turn|||
+
 
 [[https://github.com/ppouke/PWP/blob/master/documentation/database_graph.jpg|alt=database_graph]]
 
