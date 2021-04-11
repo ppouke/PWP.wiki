@@ -75,7 +75,15 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: *Write here your text*
-
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|GameCollection|X|||X||
+|Game|X|||X|X|
+|TransactionFactory|X|||X||
+|Transaction|X|X|||X|
+|Player|X|||||
+|BlockCollection|X|||X||
+|Block|X|X|||X|
 
 
 ## Resources implementation
