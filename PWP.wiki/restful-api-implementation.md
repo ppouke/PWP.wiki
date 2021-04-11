@@ -209,9 +209,9 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Juho Kalliokoski|14h| 
+||Elmeri Uotila|14h| 
+||Sakaria Pouke|14h| 
 |||| 
 
 
