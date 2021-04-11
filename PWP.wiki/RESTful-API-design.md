@@ -119,9 +119,11 @@ You can get a maximum of 2.5 points after completing this section.
 |:-------------------: |:------------:|:--------------------:|
 |GameCollection        |/api/games/                      |List of games on the server                      |
 |Game                  |/api/games/\<handle\>/           |Information about specified game                 |
-|Transaction           |/api/transactions/\<id\>         |Transaction for making changes to game           |
-|Player                |/api/players/\<playerid\>        |Player color and used blocks                     |
-|Blocks                |/api/blocks/                     |List of valid blocks to use in-game              |
+|TransactionFactory    |/api/transactions/               |Transaction factory                              |
+|Transaction           |/api/transactions/\<id\>/        |Transaction for making changes to game           |
+|Player                |/api/players/\<playerid\>/       |Player color and used blocks                     |
+|BlockCollection       |/api/blocks/                     |List of valid blocks to use in-game              |
+|Block                 |/api/blocks/\<blockid\>/         |Block with a shape                               |
 
 :pencil2: *Draw here your state machine diagram*
 ![State diagram](https://github.com/ppouke/PWP/blob/master/documentation/API-design.png)
