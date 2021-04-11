@@ -118,9 +118,9 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |GameCollection        |/api/games/                      |List of games on the server                      |
-|Game                  |/api/games/\<gameid\>/           |Information about specified game                 |
-|GameState             |/api/games/\<gameid\>/state/     |Board state and turn information                 |
-|Player                |/api/players/\<playerid\>        |Player color and available blocks                |
+|Game                  |/api/games/\<handle\>/           |Information about specified game                 |
+|Transaction           |/api/transactions/\<id\>         |Transaction for making changes to game           |
+|Player                |/api/players/\<playerid\>        |Player color and used blocks                     |
 |Blocks                |/api/blocks/                     |List of valid blocks to use in-game              |
 
 :pencil2: *Draw here your state machine diagram*
@@ -166,10 +166,12 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |GameCollection|X|||X||
-|Game|X|X||X|X|
-|GameState|X|X||||
-|Player|X|||X|X|
-|Blocks|X|||||
+|Game|X|||X|X|
+|TransactionFactory|X|||X||
+|Transaction|X|X|||X|
+|Player|X|||||
+|BlockCollection|X|||X||
+|Block|X|X|||X|
 
 
 
