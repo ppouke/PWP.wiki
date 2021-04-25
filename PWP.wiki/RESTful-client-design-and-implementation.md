@@ -188,7 +188,9 @@ You can get a maximum of 1.5 points in this section:
 </summary>
 
 <bloquote>
-Draw the screen workflow of your client (which are the possible screens that you can access from one specific screen?)
+
+Due to the nature of our application, we only require 2 screens
+![Screren workflow](https://github.com/ppouke/PWP/blob/master/documentation/ScreenFlow.png)
 
 </bloquote>
 
