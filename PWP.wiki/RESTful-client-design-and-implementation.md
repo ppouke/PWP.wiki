@@ -54,7 +54,7 @@ Our client provides the means for joining and playing a game. Upon execution, th
 
 The goal of this application is to allow users to play a game of Blokus with a clear visual interface, and without the need for understanding the underlying framework for enabling the game. This means that players are able to play the game without needing to manually send any HTML requests. Once in game, players also shouldn't have to use the command line for any game related actions.  
 
-**Functionality provided by RESTul API**
+**You must also state what is the functionality provided by the RESTful API used by this application.**
 
 
 </bloquote>
