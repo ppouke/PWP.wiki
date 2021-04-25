@@ -90,7 +90,27 @@ You can get a maximum of 1.0 points in this section:
 </summary>
 
 <bloquote>
-Provide a use case diagram of your application. For each case, specify which is the API resource/s that cover the given functionality
+**Use Case Diagram**
+
+![Blokus use case diagram](https://github.com/ppouke/PWP/blob/master/documentation/Blokus_UseCase.png)
+
+**Case Functionality**
+
+Show games: 
+
+Create game:
+
+Join game:
+
+Show available blocks:
+
+Place block:
+
+Query turn information:
+
+Exit:
+
+
 
 </bloquote>
 
