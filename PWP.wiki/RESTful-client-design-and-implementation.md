@@ -53,6 +53,13 @@ You can get a maximum of 15 points after completing this section. More detailed 
 You must provide a description of the application. You must clarify which are the goals of the application and why a user would like to use this application. <strong>You must also state what is the functionality provided by the RESTful API used by this application.</strong>
 
 
+Our client provides the means for joining and playing a game. Upon execution, the client shows the players a command line interface for joining or creating a game.Once a game is initialized, a graphical interface will popup. This interface shows a 2D representation of the board. The player can choose a block from the panel on the side of the board or flip through blocks using the scroll wheel. The player can then place that block on a valid spot on the board. The client automatically registers the placing of a block and then sends the necessary HTML requests to the server, and notifies the player if any errors are encountered. During a game, the client keeps track of whose turn it is (using periodic GET requests) and informs the player when his/her turn starts. At the end of the game the client closes the GUI and returns the players to the command line interface.
+
+The goal of this application is to allow users to play a game of Blokus with a clear visual interface, and without the need for understanding the underlying framework for enabling the game. This means that players are able to play the game without needing to manually send any HTML requests. Once in game, players also shouldn't have to use the command line for any game related actions.  
+
+**Functionality provided by RESTul API**
+
+
 </bloquote>
 
 </details>
