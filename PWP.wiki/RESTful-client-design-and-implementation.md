@@ -96,19 +96,26 @@ Use Case Diagram
 
 **Case Functionality**
 
-Show games: 
 
-Create game:
+<u>Command Line</u>
 
-Join game:
+Show games: GameCollection resource (/api/games/), GET method
 
-Show available blocks:
+Create game: GameCollection resource (/api/games/), POST method
 
-Place block:
+Join game: GameItem resource (/api/games/game1/), POST method
 
-Query turn information:
+_______________________________________________________________
 
-Exit:
+<u>GUI</u>
+
+Show available blocks: BlockCollection (/api/blocks/), GET method
+
+Place block: TransactionItem (/api/transactions/1/), POST & PUT method
+
+Query turn information: GameItem (/api/game/game1), GET method
+
+Exit: GameItem (/api/game/game1), DELETE method
 
 
 
