@@ -90,7 +90,7 @@ You can get a maximum of 1.0 points in this section:
 </summary>
 
 <bloquote>
-**Use Case Diagram**
+Use Case Diagram
 
 ![Blokus use case diagram](https://github.com/ppouke/PWP/blob/master/documentation/Blokus_UseCase.png)
 
