@@ -50,11 +50,8 @@ You can get a maximum of 15 points after completing this section. More detailed 
 </summary>
 
 <bloquote>
-Our client provides the means for joining and playing a game. Upon execution, the client shows the players a command line interface for joining or creating a game.Once a game is initialized, a graphical interface will popup. This interface shows a 2D representation of the board. The player can choose a block from the panel on the side of the board or flip through blocks using the scroll wheel. The player can then place that block on a valid spot on the board. The client automatically registers the placing of a block and then sends the necessary HTML requests to the server, and notifies the player if any errors are encountered. During a game, the client keeps track of whose turn it is (using periodic GET requests) and informs the player when his/her turn starts. At the end of the game the client closes the GUI and returns the players to the command line interface.
 
-The goal of this application is to allow users to play a game of Blokus with a clear visual interface, and without the need for understanding the underlying framework for enabling the game. This means that players are able to play the game without needing to manually send any HTML requests. Once in game, players also shouldn't have to use the command line for any game related actions.  
-
-**You must also state what is the functionality provided by the RESTful API used by this application.**
+You must provide a description of the application. You must clarify which are the goals of the application and why a user would like to use this application. You must also state what is the functionality provided by the RESTful API used by this application.
 
 
 </bloquote>
@@ -62,7 +59,6 @@ The goal of this application is to allow users to play a game of Blokus with a c
 </details>
 
 ---
-
 ---
 <details>
 <summary>
@@ -81,6 +77,12 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+Our client provides the means for joining and playing a game. Upon execution, the client shows the players a command line interface for joining or creating a game.Once a game is initialized, a graphical interface will popup. This interface shows a 2D representation of the board. The player can choose a block from the panel on the side of the board or flip through blocks using the scroll wheel. The player can then place that block on a valid spot on the board. The client automatically registers the placing of a block and then sends the necessary HTML requests to the server, and notifies the player if any errors are encountered. During a game, the client keeps track of whose turn it is (using periodic GET requests) and informs the player when his/her turn starts. At the end of the game the client closes the GUI and returns the players to the command line interface.
+
+The goal of this application is to allow users to play a game of Blokus with a clear visual interface, and without the need for understanding the underlying framework for enabling the game. This means that players are able to play the game without needing to manually send any HTML requests. Once in game, players also shouldn't have to use the command line for any game related actions.  
+
+---
+
 ### Functional requirements
 
 ---
@@ -90,34 +92,7 @@ You can get a maximum of 1.0 points in this section:
 </summary>
 
 <bloquote>
-Use Case Diagram
-
-![Blokus use case diagram](https://github.com/ppouke/PWP/blob/master/documentation/Blokus_UseCase.png)
-
-**Case Functionality**
-
-
-<u>Command Line</u>
-
-Show games: GameCollection (/api/games/), GET method
-
-Create game: GameCollection  (/api/games/), POST method
-
-Join game: GameItem (/api/games/game1/), POST method
-
-_______________________________________________________________
-
-<u>GUI</u>
-
-Show available blocks: BlockCollection (/api/blocks/), GET method
-
-Place block: TransactionItem (/api/transactions/1/), POST & PUT method
-
-Query turn information: GameItem (/api/game/game1), GET method
-
-Exit: GameItem (/api/game/game1), DELETE method
-
-
+Provide a use case diagram of your application. For each case, specify which is the API resource/s that cover the given functionality 
 
 </bloquote>
 
@@ -145,7 +120,31 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+![Blokus use case diagram](https://github.com/ppouke/PWP/blob/master/documentation/Blokus_UseCase.png)
+
+**Case Functionality**
+
+
+<u>Command Line</u>
+
+Show games: GameCollection (/api/games/), GET method
+
+Create game: GameCollection  (/api/games/), POST method
+
+Join game: GameItem (/api/games/game1/), POST method
+
+_______________________________________________________________
+
+<u>GUI</u>
+
+Show available blocks: BlockCollection (/api/blocks/), GET method
+
+Place block: TransactionItem (/api/transactions/1/), POST & PUT method
+
+Query turn information: GameItem (/api/game/game1), GET method
+
+Exit: GameItem (/api/game/game1), DELETE method
+
 
 
 
@@ -197,7 +196,7 @@ You can get a maximum of 1.5 points in this section:
 <bloquote>
 
 Due to the nature of our application, we only require 2 screens
-![Screren workflow](https://github.com/ppouke/PWP/blob/master/documentation/ScreenFlow.png)
+
 
 </bloquote>
 
@@ -223,7 +222,7 @@ Due to the nature of our application, we only require 2 screens
 
 ---
 
-:pencil2: *Add your diagrams here*
+![Screen workflow](https://github.com/ppouke/PWP/blob/master/documentation/ScreenFlow.png)
 
 ## Client implementation
 
