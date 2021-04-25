@@ -99,11 +99,11 @@ Use Case Diagram
 
 <u>Command Line</u>
 
-Show games: GameCollection resource (/api/games/), GET method
+Show games: GameCollection (/api/games/), GET method
 
-Create game: GameCollection resource (/api/games/), POST method
+Create game: GameCollection  (/api/games/), POST method
 
-Join game: GameItem resource (/api/games/game1/), POST method
+Join game: GameItem (/api/games/game1/), POST method
 
 _______________________________________________________________
 
