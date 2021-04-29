@@ -164,7 +164,13 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
+<strong>Entering the game via CLI</strong>
 
+![Client CLI](https://github.com/ppouke/PWP/blob/master/documentation/ClientCLI.PNG)
+
+
+<b>Game GUI</b>
+![Client GUI](https://github.com/ppouke/PWP/blob/master/documentation/PyGameWindow.png)
 ---
 <details>
 <summary>
@@ -183,7 +189,7 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+
 
 ### Screen workflow
 
