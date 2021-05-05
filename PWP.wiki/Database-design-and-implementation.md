@@ -140,6 +140,7 @@ game:
 |Id|Integer|not nullable|Auto incrementing|Unique|Primary key| 
 |player|Relationship to player||link to current player||links to player|
 |game|Relationship to the game||link to current board_state||links to board_state|
+|commit|Integer||Int as 0 or 1 for commiting the transaction||
 |used_blocks|String||For editing the players used blocks|||
 |board_state|String||For editing next player in turn|||
 |next_player|Integer||Reference to the next player in turn|||
