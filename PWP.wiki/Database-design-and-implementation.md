@@ -144,7 +144,7 @@ game:
 |board_state|String||For editing next player in turn|||
 
 
-[[https://github.com/ppouke/PWP/blob/master/documentation/database_graph.jpg|alt=database_graph]]
+[[https://github.com/ppouke/PWP/blob/master/documentation/database_graph.png|alt=database_graph]]
 
 ## Database implementation
 ---
