@@ -142,6 +142,7 @@ game:
 |game|Relationship to the game||link to current board_state||links to board_state|
 |used_blocks|String||For editing the players used blocks|||
 |board_state|String||For editing next player in turn|||
+|next_player|Integer||Reference to the next player in turn|||
 
 
 [[https://github.com/ppouke/PWP/blob/master/documentation/database_graph.png|alt=database_graph]]
