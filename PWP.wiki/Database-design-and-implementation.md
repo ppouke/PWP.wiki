@@ -282,7 +282,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Database testing |Sakaria|5 hours| 
-|||| 
-|||| 
+|Database design|Juho|5 hours| 
+|Database design|Elmeri|5 hours| 
 |||| 
 |||| 
