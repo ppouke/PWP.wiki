@@ -133,6 +133,8 @@ Create game: GameCollection  (/api/games/), POST method
 
 Join game: GameItem (/api/games/game1/), POST method
 
+Delete game: GameItem (/api/games/game1/), DELETE method
+
 _______________________________________________________________
 
 <u>GUI</u>
