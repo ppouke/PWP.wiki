@@ -307,8 +307,7 @@ Due to the nature of our application, we only require 2 screens
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+||Juho Kalliokoski|8h| 
+||Elmeri Uotila|8h| 
+||Sakaria Pouke|8h| 
 |||| 
