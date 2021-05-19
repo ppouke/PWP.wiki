@@ -145,8 +145,6 @@ Place block: TransactionItem (/api/transactions/1/), POST & PUT method
 
 Query turn information: GameItem (/api/game/game1), GET method
 
-Exit: GameItem (/api/game/game1), DELETE method
-
 
 
 
